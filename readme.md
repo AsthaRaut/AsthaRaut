@@ -3,7 +3,7 @@
 ### About Me
 
 A Bachelor of Computer Applications (BCA) Student
-Interested in Data Science, Artificial Intelligence, Machine Learning, and Software Development.
+Interested in Data Science, Artificial Intelligence, Machine Learning, Software Development and Web Development.
 
 ### Education
 
