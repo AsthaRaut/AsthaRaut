@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:7f00ff,100:00c6ff&height=230&section=header&text=Astha%20Raut&fontSize=60&fontColor=ffffff&animation=fadeIn&desc=Full-Stack%20(MERN)%20%7C%20GenAI%20Developer&descSize=20&descAlignY=72" width="100%" alt="Astha Raut" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3b1d6e,100:0969da&height=260&section=header&text=Astha%20Raut&fontSize=60&fontColor=ffffff&animation=fadeIn&desc=Full-Stack%20(MERN)%20%7C%20GenAI%20Developer&descSize=20&descAlignY=58&fontAlignY=38" width="100%" alt="Astha Raut" />
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00C6FF&center=true&vCenter=true&width=700&lines=%24+whoami+%E2%86%92+full-stack+engineer;Architecting+RESTful+APIs+with+Node.js+%2B+Express;Crafting+component-driven+interfaces+in+React;Integrating+LLMs+via+Gemini+%2B+OpenAI+APIs" alt="Animated developer introduction" />
 <br/><br/>
  
@@ -72,6 +72,6 @@ I am open to web development roles, internships and collaborations.
  
 ⭐ *Thanks for visiting. Connection terminated gracefully.*
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:3b1d6e,100:0969da&height=120&section=footer" width="100%" alt="" />
 </div>
  
