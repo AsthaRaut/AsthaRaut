@@ -6,7 +6,6 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=netlify&logoColor=00C7B7)](https://astharaut-portfolio.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/astharaut)
 [![Resume](https://img.shields.io/badge/Resume-2c5364?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1W7V6HOuU2LIUEx0e9o1a_rsoi6bqNqeT/view?usp=sharing)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:astharaut11@gmail.com)
  
 </div>
 ---
