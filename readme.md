@@ -64,20 +64,10 @@ flowchart LR
  
 ---
  
-## 📊 `commit_telemetry`
- 
- 
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=AsthaRaut&theme=tokyonight&hide_border=true" alt="Astha's GitHub contribution streak" />
-</div>
----
- 
 <div align="center">
 ## 🤝 `establish_connection()`
  
 I am open to web development roles, internships and collaborations.
- 
-**[Portfolio](https://astharaut-portfolio.netlify.app/)** · **[LinkedIn](https://www.linkedin.com/in/astharaut)** · **[Email](mailto:astharaut11@gmail.com)**
  
 ⭐ *Thanks for visiting. Connection terminated gracefully.*
  
