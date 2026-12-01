@@ -1,5 +1,6 @@
 <div align="center">
-<img src="./assets/terminal.svg" width="100%" alt="Terminal: Astha Raut, Full-Stack (MERN) and GenAI Developer" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:7f00ff,100:00c6ff&height=230&section=header&text=Astha%20Raut&fontSize=60&fontColor=ffffff&animation=fadeIn&desc=Full-Stack%20(MERN)%20%7C%20GenAI%20Developer&descSize=20&descAlignY=72" width="100%" alt="Astha Raut" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00C6FF&center=true&vCenter=true&width=700&lines=%24+whoami+%E2%86%92+full-stack+engineer;Architecting+RESTful+APIs+with+Node.js+%2B+Express;Crafting+component-driven+interfaces+in+React;Integrating+LLMs+via+Gemini+%2B+OpenAI+APIs" alt="Animated developer introduction" />
 <br/><br/>
  
 [![Portfolio](https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=netlify&logoColor=00C7B7)](https://astharaut-portfolio.netlify.app/)
